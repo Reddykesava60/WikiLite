@@ -53,7 +53,7 @@ wiki/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/wikilite.git
+git clone https://github.com/Reddykesava60/WikiLite.git
 cd wikilite
 ```
 
