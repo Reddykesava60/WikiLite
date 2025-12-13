@@ -1,0 +1,26 @@
+{% extends "encyclopedia/layout.html" %}
+
+
+{% block body %}
+<form method="POST" action="{% url 'newwiki' %}">
+    {% csrf_token %}
+
+    {% if error_message %}
+    <div
+        style="background-color: #f8d7da; color: #721c24; padding: 10px; border: 1px solid #f5c6cb; border-radius: 5px; margin-bottom: 10px;">
+        <strong>Error:</strong> The page "{{ existing_title }}" already exists.
+    </div>
+    {% endif %}
+
+    <label for="title"><strong>Title</strong></label>
+    <input type="text" name="title" id="title" autofocus required>
+    <br><br>
+
+    <label for="content"><strong><mark>Write content in Markdown</mark></strong></label>
+    <br>
+    <textarea id="content" name="content" rows="2" cols="10" style="resize: none;">
+</textarea>
+    <br>
+    <button type="submit">Submit</button>
+</form>
+{% endblock %}

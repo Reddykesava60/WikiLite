@@ -1,0 +1,13 @@
+{% extends 'encyclopedia/layout.html' %}
+
+{% block body %}
+<h1>{{ title }}</h1>
+
+<div>
+   {{ content|safe }}
+</div>
+
+<h1>{{ message }}</h1>
+
+<a href="{% url 'edit_save_wiki' title=title %}">Click for Edit WIKI</a>
+{% endblock %}
